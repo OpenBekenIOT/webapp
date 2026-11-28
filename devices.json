@@ -17732,6 +17732,120 @@
       "image": "https://raw.githubusercontent.com/OpenBekenIOT/webapp/main/images/sran-sr-cb01-sbl.png",
       "wiki": "",
       "product": "https://www.aliexpress.com/item/1005003170017057.html"
+    },
+    {
+      "vendor": "Tuya",
+      "bDetailed": "0",
+      "name": "Smart Double AU Wall Socket 15A with Power Monitoring",
+      "model": "",
+      "chip": "BK7238",
+      "board": "T1-3S",
+      "flags": "33555456",
+      "keywords": [
+        "Australia",
+        "Type I",
+        "BL0937"
+      ],
+      "pins": {
+        "6": "Rel;2",
+        "8": "BL0937SEL;0",
+        "9": "BL0937CF;0",
+        "10": "Btn;2",
+        "11": "Btn;1",
+        "20": "LED;1",
+        "22": "Rel;1",
+        "23": "LED;2",
+        "24": "WifiLED_n;0",
+        "26": "BL0937CF1;0"
+      },
+      "command": "backlog loglevel 0; startDriver BL0937; SetupEnergyStats 1 60 60",
+      "image": "https://obrazki.elektroda.pl/5351683900_1794284129.jpg",
+      "wiki": "https://www.elektroda.com/rtvforum/topic4187224.html"
+    },
+    {
+      "vendor": "LSC",
+      "bDetailed": "0",
+      "name": "Smart Connect Decorative Table Lamp RGBCW 4.9W 200lm",
+      "model": "",
+      "chip": "BK7238",
+      "board": "T1-U-HL",
+      "flags": "0",
+      "keywords": [
+        "Action",
+        "Calex",
+        "BP5758D",
+        "LX2510-V3.6"
+      ],
+      "pins": {
+        "6": "BP5758D_CLK;1",
+        "26": "BP5758D_DAT;1"
+      },
+      "command": "backlog BP5758D_Map 2 1 0 3 4; BP5758D_Current 25 50",
+      "image": "https://obrazki.elektroda.pl/2907351800_1794089182.jpg",
+      "wiki": "https://www.elektroda.com/rtvforum/topic4187085.html"
+    },
+    {
+      "vendor": "LSC",
+      "bDetailed": "0",
+      "name": "Smart Connect Outdoor Party Lights 13m (15 bulbs and 56 fairy lights)",
+      "model": "",
+      "chip": "LN882H",
+      "board": "on PCB",
+      "flags": "1024",
+      "keywords": [
+        "Action",
+        "SM16703P",
+        "WS2811",
+        "22#1KEY_2811W_SBD V1.1",
+        "bxikntsitbsztwwy"
+      ],
+      "pins": {
+        "6": "SM16703P_DIN;0",
+        "7": "AlwaysHigh;0",
+        "20": "Btn;0",
+        "21": "IRRecv;0"
+      },
+      "command": "backlog startDriver SM16703P; SM16703P_Init 101; startDriver PixelAnim",
+      "image": "https://obrazki.elektroda.pl/3308913000_1793396149.jpg",
+      "wiki": "https://www.elektroda.com/rtvforum/topic4186482.html"
+    },
+    {
+      "vendor": "LSC",
+      "bDetailed": "0",
+      "name": "Smart Connect Glass Convector Heater 2000W",
+      "model": "3207853.2",
+      "chip": "RTL87X0C",
+      "board": "WBR3",
+      "flags": "1028",
+      "keywords": [
+        "Action",
+        "TuyaMCU",
+        "RTL8720CF",
+        "ROFEDEZ SP007-WIFI D10"
+      ],
+      "pins": {},
+      "command": "backlog startDriver TuyaMCU; tuyaMcu_setBaudRate 9600; tuyaMcu_defWiFiState 4; linkTuyaMCUOutputToChannel 1 bool 1; setChannelType 1 Toggle; linkTuyaMCUOutputToChannel 2 val 2; setChannelType 2 TextField; setChannelLabel 2 Setpoint; linkTuyaMCUOutputToChannel 3 val 3; setChannelType 3 Temperature; linkTuyaMCUOutputToChannel 4 enum 4; setChannelType 4 TextField; linkTuyaMCUOutputToChannel 11 enum 5; setChannelType 5 ReadOnly; linkTuyaMCUOutputToChannel 7 bool 6; setChannelType 6 Toggle",
+      "image": "https://obrazki.elektroda.pl/9881284300_1794166447.png",
+      "wiki": "https://www.elektroda.com/rtvforum/topic4187134.html"
+    },
+    {
+      "vendor": "DIYGO",
+      "bDetailed": "0",
+      "name": "DGC-63T DIN Rail Switch with LCD and Power Monitoring",
+      "model": "DGC-63T",
+      "chip": "BK7238",
+      "board": "T1-U-HL",
+      "keywords": [
+        "TuyaMCU",
+        "YE04-WIFI(20250323)AC",
+        "TM1621B",
+        "TAC2121C",
+        "63A"
+      ],
+      "pins": {},
+      "command": "backlog PowerSave 0; startDriver TuyaMCU; tuyaMcu_setBaudRate 9600; tuyaMcu_defWiFiState 4; linkTuyaMCUOutputToChannel 16 bool 1; setChannelType 1 Toggle; linkTuyaMCUOutputToChannel 6 RAW_TAC2121C_VCP 8; setChannelType 8 Voltage_div10; setChannelType 9 Current_div1000; setChannelType 10 Power; linkTuyaMCUOutputToChannel 1 val 16; setChannelType 16 EnergyTotal_kWh_div100",
+      "image": "https://obrazki.elektroda.pl/5585571700_1795199703.jpg",
+      "wiki": "https://www.elektroda.com/rtvforum/topic4188022.html"
     }
   ]
 }
