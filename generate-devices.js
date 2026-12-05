@@ -49,7 +49,7 @@ function comparePins(p1, p2) {
 }
 
 function createDeviceHTML(device, safeName) {
-    const detailed = !!device.bDetailed;
+    const detailed = device.bDetailed === "1";
     const englishLink = device.wiki || "#";
     const polishLink = englishLink !== "#" ? englishLink.replace(".com", ".pl") : "https://www.elektroda.pl/rtvforum/";
 
