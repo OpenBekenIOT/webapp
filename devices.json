@@ -4751,17 +4751,23 @@
       "image": "https://obrazki.elektroda.pl/3036573800_1668572364_org.jpg",
       "wiki": "https://www.elektroda.com/rtvforum/topic3934363.html"
     },
-    {
-      "vendor": "Gosund",
-      "bDetailed": "0",
-      "name": "Gosund Smart Plug SP1-C",
-      "chip": "F8088",
-      "board": "MW013_V02",
-      "pins": {},
-      "keywords": ["relay"],
-      "image": "https://obrazki.elektroda.pl/2164493500_1667258463.jpg",
-      "wiki": "https://www.elektroda.com/rtvforum/viewtopic.php?p=20262145#20262145"
-    },
+	{
+	  "vendor": "Gosund",
+	  "bDetailed": "0",
+	  "name": "Gosund Smart Plug SP1-C",
+	  "model": "Gosund SP1-C",
+	  "chip": "F8088",
+	  "board": "MW013_V02",
+	  "keywords": ["relay"],
+	  "pins": {
+	    "0": "Rel;1",
+	    "2": "LED_n;2",
+	    "5": "LED_n;1",
+	    "9": "Btn;1"
+	  },
+	  "image": "https://obrazki.elektroda.pl/2164493500_1667258463.jpg",
+	  "wiki": "https://www.elektroda.com/rtvforum/topic4189277.html"
+	},
     {
       "vendor": "Tuya",
       "bDetailed": "1",
