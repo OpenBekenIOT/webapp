@@ -12429,6 +12429,7 @@
       "model": "",
       "chip": "BK7231N",
       "board": "CBU",
+      "flags": "1152",
       "keywords": ["Battery", "AAA", "SHT30", "RH-MAGv3B", "deepsleep"],
       "pins": {
         "7": "SHT3X_SCK;0",
