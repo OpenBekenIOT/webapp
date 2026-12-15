@@ -17883,6 +17883,30 @@
       "command": "backlog BTInit; BTSetScanMode 1; startDriver ESPHomeAPI; BTStartScan",
       "image": "https://raw.githubusercontent.com/OpenBekenIOT/webapp/main/images/jm-mesh01-wg-cr3l-ble-gateway.jpg",
       "wiki": "https://github.com/openshwprojects/OpenBK7231T_App/pull/2298"
+    },
+    {
+      "vendor": "LEDVANCE",
+      "bDetailed": "0",
+      "name": "SMART+ AC29010 RGB + Tunable White (RGBCW)",
+      "model": "AC29010",
+      "chip": "BK7231T",
+      "board": "",
+      "flags": "5632",
+      "keywords": [
+        "LEDVANCE",
+        "AC29010",
+        "rgbcw",
+        "sm2135",
+        "orbis",
+        "smart+"
+      ],
+      "pins": {
+        "24": "SM2135DAT;0",
+        "26": "SM2135CLK;0"
+      },
+      "command": "backlog startDriver SM2135; SM2135_Map 1 0 2 4 3; SM2135_Current 6 1; CTRange 154 500; led_dimmer 100; led_enableAll 1",
+      "image": "",
+      "wiki": ""
     }
   ]
 }
