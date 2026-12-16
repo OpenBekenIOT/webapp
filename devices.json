@@ -1307,6 +1307,30 @@
       "wiki": "https://www.elektroda.com/rtvforum/topic4173239.html"
     },
     {
+      "vendor": "LEDVANCE",
+      "bDetailed": "0",
+      "name": "SmartPlus Classic A100 Dimmable White Bulb E27 14W 1521lm",
+      "model": "SMART WIFI A100 14W 230V DIM FR E27",
+      "chip": "BK7231T",
+      "flags": "1280",
+      "keywords": [
+        "dimmable",
+        "2700K",
+        "warm white",
+        "smart+",
+        "E27",
+        "A100",
+        "1521lm",
+        "4058075778672"
+      ],
+      "pins": {
+        "7": "PWM;1"
+      },
+      "command": "",
+      "image": "https://shop.ledvance.com/cdn/shop/files/asset-13425870_b6d07442-34fe-4664-9c8f-82db7632a350.jpg?v=1795087740&width=1000",
+      "wiki": ""
+    },
+    {
       "vendor": "Tuya",
       "bDetailed": "0",
       "name": "Arlec Grid Connect Smart RGBW Puck Lights",
