@@ -17883,6 +17883,52 @@
       "command": "backlog BTInit; BTSetScanMode 1; startDriver ESPHomeAPI; BTStartScan",
       "image": "https://raw.githubusercontent.com/OpenBekenIOT/webapp/main/images/jm-mesh01-wg-cr3l-ble-gateway.jpg",
       "wiki": "https://github.com/openshwprojects/OpenBK7231T_App/pull/2298"
+    },
+    {
+      "vendor": "Catit",
+      "bDetailed": "1",
+      "name": "Pixi Smart Feeder (automatic cat feeder)",
+      "model": "43752",
+      "chip": "RTL87X0C",
+      "board": "WBR3",
+      "flags": "1024",
+      "keywords": [
+        "feeder",
+        "pet feeder",
+        "cat feeder",
+        "food dispenser",
+        "Hagen",
+        "Catit Pixi",
+        "RTL8720CF",
+        "110022A V0.32",
+        "Counter_r",
+        "portion counter"
+      ],
+      "pins": {
+        "2": "Counter_r;40",
+        "3": "Rel;1",
+        "4": "Rel;2",
+        "7": "dInput_NoPullUp;12",
+        "11": "dInput_NoPullUp;13",
+        "12": "PWM_ScriptOnly;4",
+        "14": "Rel;3",
+        "17": "WifiLED_n;0",
+        "18": "LED_n;5",
+        "19": "Btn_ScriptOnly;14"
+      },
+      "pin_notes": {
+        "2": "Portion sensor ('FOOD' connector): very short pulses, must be counted by interrupt (dInput always reads 0). Powered by PA14",
+        "3": "Motor H-bridge A (forward = A1/B0, reverse = A0/B1, brake = A1/B1)",
+        "4": "Motor H-bridge B",
+        "7": "Hopper level, 1 = food present, valid only with PA14 on (wait 500 ms)",
+        "11": "Power source, 1 = USB present (0 = batteries)",
+        "12": "Passive buzzer, 2.1 kHz PWM, 50 % duty",
+        "14": "Power for the IR emitters: portion sensor, and LED5 on the main board tab for the hopper level sensor",
+        "18": "Fault LED on the separate status LED board, active low",
+        "19": "Button, active low, external pull-up; produces a fake click at power-on"
+      },
+      "image": "https://obrazki.elektroda.pl/2927309300_1797804106.jpg",
+      "wiki": "https://www.elektroda.com/rtvforum/topic4190006.html"
     }
   ]
 }
