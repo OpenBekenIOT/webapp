@@ -17883,6 +17883,39 @@
       "command": "backlog BTInit; BTSetScanMode 1; startDriver ESPHomeAPI; BTStartScan",
       "image": "https://raw.githubusercontent.com/OpenBekenIOT/webapp/main/images/jm-mesh01-wg-cr3l-ble-gateway.jpg",
       "wiki": "https://github.com/openshwprojects/OpenBK7231T_App/pull/2298"
+    },
+    {
+      "vendor": "eWeLink",
+      "bDetailed": "0",
+      "name": "WHDZ04 10A CN Smart Power Metering Plug (CK-BL602-SWP1-01)",
+      "model": "WHDZ04",
+      "chip": "BL602",
+      "board": "SM-028_V1.3",
+      "flags": "1024",
+      "keywords": [
+        "eWeLink",
+        "WHDZ04",
+        "CK-BL602-SWP1-01",
+        "UIID 182",
+        "SM-028_V1.3",
+        "BL0937",
+        "10A",
+        "CN",
+        "plug",
+        "power monitoring",
+        "2022DP15141"
+      ],
+      "pins": {
+        "2": "Rel;1",
+        "3": "BL0937CF1;0",
+        "14": "BL0937CF;0",
+        "17": "Btn;1",
+        "20": "LED_n;1",
+        "21": "BL0937SEL;0"
+      },
+      "command": "backlog startDriver BL0937; startDriver NTP",
+      "image": "https://raw.githubusercontent.com/OpenBekenIOT/webapp/main/images/ewelink-whdz04-ck-bl602-swp1-01.jpg",
+      "wiki": "https://github.com/openshwprojects/OpenBK7231T_App/issues/2362"
     }
   ]
 }
