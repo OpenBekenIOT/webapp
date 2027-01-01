@@ -17883,6 +17883,25 @@
       "command": "backlog BTInit; BTSetScanMode 1; startDriver ESPHomeAPI; BTStartScan",
       "image": "https://raw.githubusercontent.com/OpenBekenIOT/webapp/main/images/jm-mesh01-wg-cr3l-ble-gateway.jpg",
       "wiki": "https://github.com/openshwprojects/OpenBK7231T_App/pull/2298"
+    },
+    {
+      "vendor": "Nivian",
+      "bDetailed": "0",
+      "name": "WiFi Garage Door Controller",
+      "model": "NVS-GARAGEMINISWITCH-W",
+      "chip": "BK7238",
+      "board": "T1-M",
+      "flags": "0",
+      "keywords": ["garage", "door", "reed", "Nivian"],
+      "pins": {
+        "1": "Btn;1",
+        "8": "Rel;1",
+        "9": "dInput;2",
+        "24": "WifiLED;0"
+      },
+      "command": "addChangeHandler Channel1 == 1 addRepeatingEvent 1 1 SetChannel 1 0",
+      "image": "",
+      "wiki": ""
     }
   ]
 }
