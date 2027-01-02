@@ -415,19 +415,31 @@
             console.log('start ota ');
             let url = window.device+'/api/ota';
             if (this.otadata){
+                const sentBytes = this.otadata.byteLength;
                 fetch(url, { 
                         method: 'POST',
                         body: this.otadata
                     })
-                    .then(response => response.text())
+                    .then(response => {
+                        if (!response.ok) throw new Error('OTA HTTP ' + response.status);
+                        return response.text();
+                    })
                     .then(text => {
+                        // RBL firmware reports uploaded bytes. Other platforms may report zero on success.
+                        if (this.chipSetUsesRBL() && JSON.parse(text).size !== sentBytes) {
+                            throw new Error('OTA size mismatch');
+                        }
                         console.log('received '+text);
                         this.otatext += ' finished:'+text;
                         this.status += '<br/>rebooting...';
                         this.bOTAstarted = false;
                         this.reboot(cb);
                     })
-                    .catch(err => console.error(err)); // Never forget the final catch!
+                    .catch(err => {
+                        this.bOTAstarted = false;
+                        this.status += '<br/>OTA upload could not be confirmed. Reboot cancelled.';
+                        console.error(err);
+                    });
             } else {
                 this.bOTAstarted = false;
             }
